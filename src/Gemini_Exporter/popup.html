@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 220px; padding: 15px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; margin: 0; }
+    h3 { margin-top: 0; font-size: 16px; color: #333; text-align: center; }
+    button { 
+      display: block; width: 100%; margin-bottom: 8px; padding: 10px; 
+      background-color: #1a73e8; color: white; border: none; border-radius: 5px; 
+      cursor: pointer; font-weight: bold; transition: background 0.2s;
+    }
+    button:hover { background-color: #1557b0; }
+    #btn-pdf { background-color: #d93025; } #btn-pdf:hover { background-color: #a50e0e; }
+    #btn-md { background-color: #34a853; } #btn-md:hover { background-color: #2b803e; }
+  </style>
+</head>
+<body>
+  <h3>Exportador de Gemini</h3>
+  <button id="btn-txt">📄 Exportar a Texto (.txt)</button>
+  <button id="btn-md">📝 Exportar a Markdown (.md)</button>
+  <button id="btn-csv">📊 Exportar a CSV (.csv)</button>
+  <button id="btn-pdf">📕 Exportar a PDF</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
